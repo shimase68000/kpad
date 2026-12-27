@@ -83,7 +83,7 @@
 | Shift+Esc | 終了 |
 
 T1〜T9 はテンキーの 1〜9。
-基本の操作は[クイックガイド](docs/quickstart.ja.md)、すべての操作は[操作説明書](docs/manual.ja.md)を参照。
+すべての操作は[操作説明書](docs/manual.ja.md)を参照。
 
 ## 注意事項
 
@@ -99,8 +99,7 @@ GitHub の [Issues](../../issues)、または X (https://x.com/shimase) で受�
 
 ## ドキュメント
 
-- [クイックガイド](docs/quickstart.ja.md): 基本の操作
-- [操作説明書（詳細版）](docs/manual.ja.md): すべての操作
+- [操作説明書](docs/manual.ja.md): すべての操作
 - [リリースノート](RELEASES.ja.md)
 
 ## ライセンス
