@@ -6,6 +6,8 @@ A Windows tool that assigns audio files to the numpad keys 1–9 and plays a sou
 
 Version: Prototype 0.00 (pre-release)
 
+![KPad window](docs/images/kpad.png)
+
 ## Overview
 
 - The pads are laid out 3×3 like the numpad (from the top: 7 8 9 / 4 5 6 / 1 2 3)
