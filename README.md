@@ -24,14 +24,14 @@ Version: Prototype 0.00 (pre-release)
 - **Play even when inactive:** The numpad also plays when KPad is not the active window (default: OFF)
 - **Always on top:** Toggled with F12 (default: OFF)
 - **Kit:** The assigned audio files and play modes are saved in the kit file (default.kpkit)
-- **Single instance:** Only one KPad can run at a time
+- **Single instance:** Only one KPad can run at a time (multiple instances are not allowed)
 - **Display language:** Japanese, English. Other languages can be added with language files
   - The default is Japanese. To switch to English, right-click a pad and select Language → English
 
 ## Requirements
 
 - Windows 10 / 11 (64-bit)
-- .NET 10 Desktop Runtime (x64) (see "Installing the .NET 10 Desktop Runtime" below)
+- .NET 10 Desktop Runtime (x64) is required (for the installation steps, see "Download and start")
 
 ## Download and start
 

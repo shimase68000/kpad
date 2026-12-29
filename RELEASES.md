@@ -2,10 +2,10 @@
 
 English | [日本語](RELEASES.ja.md)
 
-**Updated:** TBD\
+**Updated:** 2026-12-29\
 **Author:** UG.
 
-## Prototype 0.00 (pre-release) — TBD
+## Prototype 0.00 (pre-release) — 2026-12-29
 
 First public version.
 

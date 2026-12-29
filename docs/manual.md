@@ -37,9 +37,9 @@ For download and start, see the [README](../README.md).
 - Windows 10 / 11 (64-bit)
 - .NET 10 Desktop Runtime
 - Audio files: WAV, FLAC, MP3, m4a, MP4, AAC, WMA, AIFF (.aiff / .aif)
-  - Mono and stereo. Mono files are played as stereo. Files with 3 or more channels cannot be assigned (the reason is shown on the pad).
+  - Mono and stereo. Mono files are played as stereo. Files with 3 or more channels cannot be assigned (the reason for the error is shown on the pad).
   - For MP4, the audio track is played.
-  - The sample rate is converted to match the playback device.
+  - The sample rate for playback is converted to match the playback device.
 
 ## How keys are written in this document
 
@@ -54,17 +54,17 @@ For download and start, see the [README](../README.md).
 
 ## Starting
 
-Running `KPad.exe` opens the pad window. The pads are laid out 3×3 like the numpad (from the top: 7 8 9 / 4 5 6 / 1 2 3), and each pad shows its key number and file name.
+Running `KPad.exe` opens the pad window. The pads are laid out 3×3 like the numpad (from the top: 7 8 9 / 4 5 6 / 1 2 3), and each pad shows its key number and the name of the assigned file.
 
-- Only one KPad can run at a time. If you run `KPad.exe` again while KPad is running, the running KPad window comes to the front (it is restored if minimized).
-- The files that were assigned when KPad last exited are loaded again at startup.
+- Only one KPad can run at a time. If you try to start another one, the window of the KPad that is already running comes to the front (it is restored if minimized).
+- The files that were assigned when KPad last exited are loaded again at startup. A pad whose file cannot be found turns red.
 
 ## Assigning files to pads
 
 | Operation | Description |
 | --- | --- |
-| Drop | Drop an audio file on a pad (one file only; multiple files are not accepted) |
-| Menu "Assign file..." | Right-click the pad, then select a file to assign |
+| Drop | Drop an audio file on a pad (one file only; multiple files at once are not accepted) |
+| Menu "Assign file..." | Right-click on the pad to assign to, then select a file to assign |
 | Menu "Unassign" | Remove the assignment from the pad |
 
 - When a file is assigned, the whole file is loaded into memory. Changing the file afterwards does not change the sound. To use the changed file, assign it again.
@@ -83,14 +83,14 @@ Running `KPad.exe` opens the pad window. The pads are laid out 3×3 like the num
 | Red (reason in parentheses) | Could not be loaded. If the file is missing, "File not found" |
 
 - A pad that could not be loaded keeps its assignment (the file location). It is loaded again at the next start.
-- A pad whose play mode, volume, pan or playback speed differs from the default shows its settings under the file name (e.g. [Loop, 1000 ms, Stop on release, 80%, L30, ×1.5]).
+- A pad whose play mode, volume, pan or playback speed has been changed shows its settings under the file name (e.g. [Loop, 1000 ms, Stop on release, 80%, L30, ×1.5]).
 
 ## Playing
 
 - Pressing T1–T9 plays the pad's sound from the beginning. When Setting "Play with mouse click" is ON (default), left-clicking a pad also plays it.
 - Playing a pad that is already playing stops it and plays it again from the beginning.
 - Sounds of different pads play on top of each other.
-- Holding a key down plays the sound only once (key repeat does not play it). To play it again, release the key and press it again.
+- Holding a key down plays the sound only once (key repeat does not play it). To play it again, release the key and press it again, or turn on Pad setting "Loop playback".
 - Releasing the key does not stop the playback. Turn on Pad setting "Stop on key release" to stop it on release.
 - The numpad plays only when NumLock is in the state chosen in Setting "Play with numpad" (default: when NumLock is ON).
 - Normally the numpad plays only while the KPad window is active. To play while you use other applications, turn on Setting "Play even when inactive".
@@ -101,7 +101,6 @@ Running `KPad.exe` opens the pad window. The pads are laid out 3×3 like the num
 | Key | Action |
 | --- | --- |
 | T1–T9 | Play the sound of the matching pad from the beginning |
-| T0 | Nothing (reserved for future features) |
 | F1 | Stop all (stop all sounds that are playing) |
 | F11 | Play with mouse click ON / OFF |
 | F12 | Always on top ON / OFF |
@@ -115,7 +114,7 @@ Running `KPad.exe` opens the pad window. The pads are laid out 3×3 like the num
 
 ## Mouse
 
-| Operation | Play with mouse click ON (default) | Play with mouse click OFF |
+| Operation | When Setting "Play with mouse click" is ON (default) | When Setting "Play with mouse click" is OFF |
 | --- | --- | --- |
 | Left-click a pad | Play the pad's sound (it plays the moment you press the button) | Nothing |
 | Left-drag a pad | Nothing | Move the window |
@@ -212,7 +211,7 @@ Operations common to the play length, volume / pan and playback speed dialogs.
 
 - Setting "Play with numpad" chooses whether the numpad plays when NumLock is ON or when it is OFF (default: when ON). In the other state, pressing the numpad does not play anything.
 - While the numpad plays, a frame (the frame indicator) is shown inside the window. While it does not play, the frame disappears.
-- The color of the frame is chosen with Setting "Frame indicator color" (default: #4F00FF).
+- The color of the frame can be selected with Setting "Frame indicator color" (default: #4F00FF).
 
 ## Play even when inactive
 
@@ -306,14 +305,14 @@ Choose the display language with Setting "Language".
 - The default is Japanese. To switch to English, right-click a pad and select Language → English.
 - Language files are placed in the `language` folder in the same place as `KPad.exe`, named language.<language code>.json. A file for English is included.
 - Placing a language file in the `language` folder adds that language. `language\language.en.json` is made so that an AI can create a language file from it. Give this file to an AI and ask it to translate it into the language you want to add.
-- Items without a translation are shown in Japanese.
+- Items that have no translation in the language file are shown in Japanese.
 
 ### How to make a language file (example using an AI)
 
 1. Give `language.en.json` to an AI with an instruction like this:\
    "Using the English language file (language.en.json) as a reference, create a language file for [language]."
 2. Copy the created language file (language.xx.json) to the `language` folder.
-3. Select the added language with Setting "Language".
+3. Check that the added language appears in Setting "Language", and select it.
 
 ## Settings file and kit file
 
