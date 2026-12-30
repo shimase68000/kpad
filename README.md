@@ -98,7 +98,7 @@ For all operations, see the [manual](docs/manual.md).
 
 ## Reporting bugs
 
-Bug reports are accepted on GitHub [Issues](../../issues) or on X (https://x.com/shimase).\
+Bug reports are accepted on GitHub [Issues](../../issues) or on X (https://x.com/shimase). \
 Please include the version shown in About and a log file (`KPad_date_time.log`) recorded with the log window ON. The log contains file paths and device names, so check its contents before posting it.
 
 ## Documents
