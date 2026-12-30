@@ -18,7 +18,7 @@ While KPad is a Prototype, the formats of the settings file and the kit file may
 - Play modes per pad: loop playback, play length, playback speed, stop on key release, volume / pan
 - TEST (SPACE) in the settings dialogs lets you hear the settings you are entering right away
 - Play even when inactive (the numpad plays while you use other applications)
-- Automatically follows changes of the playback device
+- Automatically follows changes to the default playback device (when automatic mode is enabled)
 - Sample sounds (a drum kit of 9 sounds) included
 - Display language: Japanese, English. Other languages can be added with language files
 
