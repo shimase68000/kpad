@@ -121,4 +121,6 @@ MIT License（[LICENSE.txt](LICENSE.txt)）
 
 ---
 
+<footer>
 <p align="center">Copyright (c) 2026 UG.</p>
+</footer>

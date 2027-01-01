@@ -37,4 +37,6 @@ Prototype の間は、設定ファイルやキットファイルの形式が変�
 
 ---
 
+<footer>
 <p align="center">Copyright (c) 2026 UG.</p>
+</footer>

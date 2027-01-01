@@ -110,7 +110,7 @@ Please include the version shown in About and a log file (`KPad_date_time.log`) 
 
 MIT License ([LICENSE.txt](LICENSE.txt))
 
-The source code will be published with v1.00.
+The source code is planned to be published with v1.00.
 
 Libraries used:
 
@@ -122,4 +122,6 @@ The full license texts of the libraries are in [THIRD-PARTY-NOTICES.txt](THIRD-P
 
 ---
 
+<footer>
 <p align="center">Copyright (c) 2026 UG.</p>
+</footer>

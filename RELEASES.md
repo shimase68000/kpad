@@ -37,4 +37,6 @@ For all features, see the [README](README.md) and the [manual](docs/manual.md).
 
 ---
 
+<footer>
 <p align="center">Copyright (c) 2026 UG.</p>
+</footer>

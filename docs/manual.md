@@ -337,4 +337,6 @@ Choose the display language with Setting "Language".
 
 ---
 
+<footer>
 <p align="center">Copyright (c) 2026 UG.</p>
+</footer>
